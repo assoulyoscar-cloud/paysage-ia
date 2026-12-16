@@ -6,11 +6,11 @@ Chaque outil a son dépôt, sa spécification métier et ses exemples anonymisé
 
 ## Les outils
 
-- **Comptes rendus de chantier** : compte rendu structuré à partir de notes en vrac, page de garde, intervenants, tâches à anticiper, photos légendées. Dépôt : comptes-rendus-relance-
-- **Relances mail** : relances de chantier encadrées, deux relances maximum, veille boîte mail, réponses automatiques, agenda synchronisé, validation humaine. Dépôt : relance-mails
-- **Relecture technique** : contrôle CCTP et DPGF, normes à jour, postes manquants, cohérence des unités et des prix. Dépôt : relecture-technique
-- **MOE Copilot** : génération de CCTP et estimatifs paysage / VRD, code en dépôt privé, vitrine publique. Dépôt : Moecopilot
-- **StockPredi** : calepinage, terrasse bois et quantitatifs, vos métrés en deux minutes, PDF chantier. Site : stockpredi.fr
+- **[Comptes rendus de chantier](https://github.com/assoulyoscar-cloud/compte-rendu-chantier)** : compte rendu structuré à partir de notes en vrac, page de garde, intervenants, tâches à anticiper, photos légendées.
+- **[Relances mail](https://github.com/assoulyoscar-cloud/relance-mails)** : relances de chantier encadrées, deux relances maximum, veille boîte mail, réponses automatiques, agenda synchronisé, validation humaine.
+- **[Relecture technique](https://github.com/assoulyoscar-cloud/relecture-technique)** : contrôle CCTP et DPGF, normes à jour, postes manquants, cohérence des unités et des prix.
+- **[MOE Copilot](https://github.com/assoulyoscar-cloud/moe-copilot-vitrine)** : génération de CCTP et estimatifs paysage / VRD, code en dépôt privé, vitrine publique.
+- **StockPredi** : calepinage, terrasse bois et quantitatifs, vos métrés en deux minutes, PDF chantier. Site : [stockpredi.fr](https://stockpredi.fr)
 
 ## Principe
 
